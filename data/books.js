@@ -1,7 +1,3 @@
-// books.js — gerado automaticamente por conversao.js
-// Formato unificado (Studio Split-View).
-// ⚠️ Campos marcados com "⚠️" no conversor precisam de revisão manual.
-
 export const booksData = [
     {
         "id": "os-monstros-do-cartografo",
@@ -1178,6 +1174,31 @@ export const booksData = [
         ],
         "links": {
             "skoob": "https://www.skoob.com.br/pt/book/11967826",
+            "goodreads": "https://www.goodreads.com/",
+            "publisher": "https://www.penguin.co.uk/"
+        }
+    },
+    {
+        "id": "depois-de-auschwitz",
+        "title": "Deppois de Auschwitz",
+        "author": "Eva Schloss",
+        "publisher": "Universo dos Livros",
+        "collection": "Universo dos Livros • Coleção",
+        "year": 2013,
+        "pages": 304,
+        "genre": "Gênero",
+        "time": "~ 10h 08m",
+        "rating": 5,
+        "status": "lido",
+        "coverUrl": "./src/img/capas/depois-de-auschwitz.webp",
+        "quote": "Há alguns meses, quanto terminei meu discurso em uma ocasião, olhei para a sala repleta de alunos. Uma garota de olhos escuros da Somália levantou a mão, hesitante, e perguntou: - Você acha que isso pode voltar a acontecer? Não posso responder isso, mas talvez você possa. Será que pode voltar a acontecer? Eu espero que não",
+        "quoteAuthor": "- Eva Schloss",
+        "synopsis1": "Em seu aniversário de quinze anos, Eva é enviada para Auschwitz. Sua sobrevivência depende da sorte, da sua própria determinação e do amor de sua mãe, Fritzi. Quando Auschwitz é extinto, mãe e filha iniciam a longa jornada de volta para casa. Elas procuram desesperadamente pelo pai e pelo irmão de Eva, de quem haviam se separado. A notícia veio alguns meses depois: tragicamente, os dois foram mortos. Este é um depoimento honesto e doloroso de uma pessoa que sobreviveu ao Holocausto.",
+        "synopsis2": " As lembranças e descrições de Eva são sensíveis e vívidas, e seu relato traz o horror para tão perto quanto poderia estar. Mas também traz a luta de Eva para viver carregando o peso de seu terrível passado, ao mesmo tempo em que inspira e motiva pessoas com sua mensagem de perseverança e de respeito ao próximo – e ainda dá continuidade ao trabalho de seu padrasto Otto, pai de Anne Frank, garantindo que o legado de Anne nunca seja esquecido.",
+        "review": "Ler a história de Eva depois de algum tempo desde que li O Diário de Anne Frank foi como construir uma ponte rica em detalhes sobre esse trecho cinza da história da humanidade. Eva, a irmã que sobreviveu para contar, estabelece um vínculo intrínseco com esse contexto por ter vivido o mesmo tempo e os mesmos horrores. Seu relato sobre Birkenau e Auschwitz nos traz, cada vez mais, a essência de como foram e de como ocorreram as atrocidades cometidas pela SS e seus colaboradores. \n\n Os detalhes nos conduzem para dentro dessa experiência de forma que nos tiram o fôlego, principalmente quando ela relata a chegada e o 'banho': ao ler, sentimos toda a nossa realidade pesar por nos imergirmos nesse momento. \n\n Uma história e tanto — de fato, muito triste por sabermos o que fizeram sem motivo. Que isso jamais venha a ocorrer novamente, e que lutemos diariamente para que nunca mais aconteça.",
+        "tags": ["Não-Fição", "História"],
+        "links": {
+            "skoob": "https://www.skoob.com.br/pt/book/375076",
             "goodreads": "https://www.goodreads.com/",
             "publisher": "https://www.penguin.co.uk/"
         }
