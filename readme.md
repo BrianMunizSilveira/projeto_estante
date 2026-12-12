@@ -123,6 +123,20 @@ Insira um novo objeto no array `booksData`, em `data/books.js`, seguindo o padr�
 
 ---
 
+## Atividade do repositório
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrianMunizSilveira/BrianMunizSilveira/main/glancecard/projeto_estante-dark.svg">
+  <img src="https://raw.githubusercontent.com/BrianMunizSilveira/BrianMunizSilveira/main/glancecard/projeto_estante-light.svg" width="880" alt="Atividade do repositório projeto_estante">
+</picture><br>
+<sub>Feito com <a href="https://github.com/gfazioli/glancecard">glancecard</a> · atualizado diariamente</sub>
+
+</div>
+
+---
+
 ## Autor
 
 **Brian Muniz Silveira** — desenvolvedor front-end, apaixonado por literatura, tecnologia e pelo poder transformador da educação.
