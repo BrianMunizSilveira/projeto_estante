@@ -1,74 +1,97 @@
+<div align="center">
+
 # 📚 Minha Estante Virtual
 
 > "Cada página lida é um passo em direção a um futuro mais consciente e inspirador."
 
-Bem-vindo(a) ao **Minha Estante Virtual**! Este é um projeto frontend desenvolvido para catalogar, explorar e compartilhar minhas leituras de forma interativa. Funciona como um *Studio Split-View*: de um lado, a estante com a coleção de livros; do outro, um painel de leitura com sinopses, metadados e minhas resenhas críticas.
+Catálogo interativo das minhas leituras: **40 obras** e **38 resenhas** em um *Studio Split-View* — de um lado a estante, do outro a ficha completa de cada livro.
 
-O projeto foi criado com o objetivo de aprimorar minhas habilidades em desenvolvimento web, ao mesmo tempo que serve como um refúgio literário digital e um portfólio vivo da minha jornada como leitor.
+[![Demo](https://img.shields.io/badge/Demo-Acessar%20o%20site-8B5E3C?style=for-the-badge&logo=vercel&logoColor=white)](https://projeto-estante.vercel.app/)
 
----
+<a href="https://projeto-estante.vercel.app/"><img src="assets/screenshot.jpg" alt="Screenshot da Minha Estante Virtual" width="880"></a>
 
-## 🚀 Tecnologias Utilizadas
-
-O projeto foi construído utilizando tecnologias modernas de frontend, sem a necessidade de frameworks complexos (como React ou Vue), priorizando performance e simplicidade:
-
-*   **HTML5** — Estrutura semântica e acessível.
-*   **Tailwind CSS** (via CDN) — Estilização rápida, responsiva e com design system customizado (cores, tipografia e espaçamentos únicos).
-*   **JavaScript (ES6+)** — Lógica de renderização, filtros de busca, manipulação de estado e interatividade (Vanilla JS).
-*   **Google Fonts & Material Symbols** — Tipografia elegante (Inter e Merriweather) e ícones vetoriais.
-*   **Arquitetura de Dados** — Todo o catálogo é gerenciado por um arquivo estático (`books.js`), facilitando a adição e manutenção de novos livros.
+</div>
 
 ---
 
-## 📂 Estrutura do Projeto
+## Sobre o projeto
+
+A **Minha Estante Virtual** é um projeto front-end para catalogar, explorar e compartilhar minhas leituras. Ao selecionar um livro na estante, um painel de leitura exibe sinopse, metadados (editora, ano, páginas, gênero), minha avaliação e minha resenha — sem recarregar a página.
+
+O projeto nasceu para aprimorar minhas habilidades em desenvolvimento web e, ao mesmo tempo, servir como um refúgio literário digital: um portfólio vivo da minha jornada como leitor.
+
+---
+
+## Funcionalidades
+
+- **Catálogo dinâmico** — grade de livros gerada automaticamente a partir dos dados em `data/books.js`
+- **Studio Split-View** — layout que divide a tela entre a estante e os detalhes da obra selecionada
+- **Busca e filtros** — pesquisa por título, autor ou gênero, com filtros rápidos por categoria
+- **Abas de conteúdo** — alternância entre "Visão Geral & Sinopse" e "Minha Resenha"
+- **Favoritos** — sistema em memória para favoritar e desfavoritar livros durante a navegação
+- **Status de leitura** — selos de *Lido*, *Favorito* e *Lendo* em cada obra
+- **Links externos** — acesso rápido às páginas do Skoob, Goodreads e da editora
+
+---
+
+## Tecnologias
+
+Construído sem frameworks, priorizando performance e simplicidade:
+
+- **HTML5** — estrutura semântica e acessível
+- **Tailwind CSS** (via CDN) — estilização responsiva com design system customizado
+- **JavaScript (ES6+)** — renderização, filtros, busca e manipulação de estado em Vanilla JS, com módulos `import/export`
+- **Google Fonts e Material Symbols** — tipografia Inter e Merriweather, e ícones vetoriais
+- **Dados estáticos** — todo o catálogo vive em `data/books.js`, o que facilita adicionar e manter novos livros
+
+---
+
+## Estrutura do projeto
 
 ```text
-/
-├── index.html          # Estrutura principal da interface (UI)
-├── app.js              # Lógica de renderização, filtros e interatividade
-├── data
-    └──books.js            # Banco de dados estático com todas as informações dos livros
-├── README.md           # Documentação do projeto
-└── src/
-    └── img/
-        └── capas/      # Diretório contendo as imagens das capas dos livros (.webp)
+projeto_estante/
+├── index.html          # Estrutura principal da interface
+├── app.js              # Renderização, filtros, busca e interatividade
+├── data/
+│   └── books.js        # Catálogo com as informações de todos os livros
+├── assets/
+│   └── screenshot.jpg  # Imagem de apresentação deste README
+├── src/
+│   └── img/
+│       └── capas/      # Capas dos livros (.webp)
+└── readme.md           # Documentação do projeto
 ```
 
 ---
 
-## ⚙️ Como Executar o Projeto
+## Como executar
 
-Como o projeto utiliza módulos JavaScript (`import/export`), é necessário rodá-lo através de um servidor local para evitar problemas de CORS.
+Como o projeto usa módulos JavaScript (`import/export`), é necessário rodá-lo por um servidor local para evitar problemas de CORS.
 
-1. Clone este repositório:
+1. Clone o repositório:
+
    ```bash
-   git clone https://github.com/seu-usuario/minha-estante-virtual.git
+   git clone https://github.com/BrianMunizSilveira/projeto_estante.git
+   cd projeto_estante
    ```
-2. Navegue até a pasta do projeto:
+
+2. Inicie um servidor local:
+
    ```bash
-   cd minha-estante-virtual
+   # Python
+   python -m http.server 8000
+
+   # ou Node.js
+   npx serve
    ```
-3. Inicie um servidor local (você pode usar o Live Server do VS Code, Python ou Node.js):
-   *   **Python:** `python -m http.server 8000`
-   *   **Node.js (npx):** `npx serve`
-4. Abra o navegador e acesse `http://localhost:8000`.
+
+3. Abra `http://localhost:8000` no navegador.
 
 ---
 
-## 📖 Funcionalidades
+## Como adicionar um novo livro
 
-*   **Catálogo Dinâmico:** Grade de livros gerada automaticamente a partir do arquivo `books.js`.
-*   **Studio Split-View:** Layout responsivo que divide a tela entre a estante (esquerda) e os detalhes da obra selecionada (direita).
-*   **Busca e Filtros:** Pesquisa por título, autor, editora, gênero ou tags. Filtros rápidos por categorias (Fantasia, Não-Ficção, Literatura Brasileira, Ficção, etc.).
-*   **Abas de Conteúdo:** Alternância suave entre a aba de "Visão Geral & Sinopse" e a aba "Minha Resenha".
-*   **Favoritos em Tempo Real:** Sistema em memória para favoritar e desfavoritar livros.
-*   **Links Externos:** Acesso rápido às páginas do Skoob, Goodreads e site da Editora.
-
----
-
-## 📝 Como Adicionar um Novo Livro
-
-Para adicionar um novo livro à estante, basta inserir um novo objeto no array `booksData` dentro do arquivo `books.js`, seguindo o padrão:
+Insira um novo objeto no array `booksData`, em `data/books.js`, seguindo o padrão abaixo, e coloque a capa correspondente em `src/img/capas/`:
 
 ```javascript
 {
@@ -80,7 +103,7 @@ Para adicionar um novo livro à estante, basta inserir um novo objeto no array `
     "year": 2024,
     "pages": 300,
     "genre": "Gênero",
-    "time": "~ 5h 00m", // Formato: ~ Xh YYm
+    "time": "~ 5h 00m",
     "rating": 5,
     "status": "favorito", // ou "lido", "lendo"
     "coverUrl": "./src/img/capas/nome-da-capa.webp",
@@ -97,18 +120,17 @@ Para adicionar um novo livro à estante, basta inserir um novo objeto no array `
     }
 }
 ```
-> **Dica:** Certifique-se de colocar a imagem da capa correspondente na pasta `src/img/capas/`.
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
-**Brian Muniz Silveira**
-*   Apaixonado por literatura, tecnologia e pelo poder transformador da educação.
-*   [LinkedIn](https://www.linkedin.com/in/brian-muniz-silveira/) | [GitHub](https://github.com/BrianMunizSilveira) | [Skoob](https://www.skoob.com.br/pt/user/67bd1f6b70c4abc337fc4158/bookshelf)
+**Brian Muniz Silveira** — desenvolvedor front-end, apaixonado por literatura, tecnologia e pelo poder transformador da educação.
+
+[GitHub](https://github.com/BrianMunizSilveira) · [LinkedIn](https://www.linkedin.com/in/brian-muniz-silveira-220367297/) · [Portfólio](https://portfolio-brianmuniz.vercel.app/) · [Skoob](https://www.skoob.com.br/pt/user/67bd1f6b70c4abc337fc4158/bookshelf)
 
 ---
 
-## 📄 Licença
+## Licença
 
-Este projeto é de uso pessoal e educacional. Sinta-se à vontade para se inspirar na estrutura, mas lembre-se de que as resenhas e a curadoria são autorais. 😉
+Projeto de uso pessoal e educacional. Sinta-se à vontade para se inspirar na estrutura, mas as resenhas e a curadoria são autorais.
