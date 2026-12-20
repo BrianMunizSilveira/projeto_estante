@@ -141,7 +141,7 @@ Insira um novo objeto no array `booksData`, em `data/books.js`, seguindo o padr�
 
 **Brian Muniz Silveira** — desenvolvedor front-end, apaixonado por literatura, tecnologia e pelo poder transformador da educação.
 
-[GitHub](https://github.com/BrianMunizSilveira) · [LinkedIn](https://www.linkedin.com/in/brian-muniz-silveira-220367297/) · [Portfólio](https://portfolio-brianmuniz.vercel.app/) · [Skoob](https://www.skoob.com.br/pt/user/67bd1f6b70c4abc337fc4158/bookshelf)
+[GitHub](https://github.com/BrianMunizSilveira) · [LinkedIn](https://www.linkedin.com/in/brian-muniz-silveira/) · [Portfólio](https://portfolio-brianmuniz.vercel.app/) · [Skoob](https://www.skoob.com.br/pt/user/67bd1f6b70c4abc337fc4158/bookshelf)
 
 ---
 
