@@ -1180,7 +1180,7 @@ export const booksData = [
     },
     {
         "id": "depois-de-auschwitz",
-        "title": "Deppois de Auschwitz",
+        "title": "Depois de Auschwitz",
         "author": "Eva Schloss",
         "publisher": "Universo dos Livros",
         "collection": "Universo dos Livros • Coleção",
