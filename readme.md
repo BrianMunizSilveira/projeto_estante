@@ -4,7 +4,7 @@
 
 > "Cada página lida é um passo em direção a um futuro mais consciente e inspirador."
 
-Catálogo interativo das minhas leituras: **40 obras** e **38 resenhas** em um *Studio Split-View* — de um lado a estante, do outro a ficha completa de cada livro.
+Catálogo interativo das minhas leituras: **41 obras** e **39 resenhas** em um *Studio Split-View* — de um lado a estante, do outro a ficha completa de cada livro.
 
 [![Demo](https://img.shields.io/badge/Demo-Acessar%20o%20site-8B5E3C?style=for-the-badge&logo=vercel&logoColor=white)](https://projeto-estante.vercel.app/)
 
